@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anuvind P – PhD Research Scholar | MEMS & Mass Flow Controller</title>
+    <meta name="description" content="Portfolio of Anuvind P, PhD Research Scholar at BITS Pilani, Goa Campus. Specializing in Microfabrication, MEMS, Mass Flow Controller, and Embedded Systems.">
+    <meta name="keywords" content="Anuvind P, BITS Pilani, MEMS, Mass Flow Controller, Microfabrication, NIT Calicut, Tata Elxsi, Embedded Systems, Sensors">
+    <meta name="author" content="Anuvind P">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Ambient Background Particles -->
+    <canvas id="hero-particles" class="bg-particles"></canvas>
+
+    <!-- Header / Sticky Navigation -->
+    <header class="header" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="brand">
+                <div class="brand-avatar">AP</div>
+                <div class="brand-text">
+                    <span class="brand-name">Anuvind P <span class="phd-badge">PhD Scholar</span></span>
+                    <span class="brand-sub">BITS Pilani Goa • MEMS & Mass Flow Controller</span>
+                </div>
+            </a>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme" title="Toggle Light/Dark Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-bg-glow"></div>
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <div class="status-pill">
+                    <span class="pulse-dot"></span> Doctoral Candidate @ BITS Pilani, Goa Campus
+                </div>
+                <h1 class="hero-title">
+                    Hi, I'm <span class="gradient-text">Anuvind P</span>
+                </h1>
+                <p class="hero-subtitle-type">
+                    Specializing in <span id="typed-text" class="typed-highlight"></span><span class="typing-cursor">|</span>
+                </p>
+                <p class="hero-bio">
+                    PhD Research Scholar at BITS Pilani, Goa Campus, working in Microfabrication, MEMS, and Mass Flow Controller under Dr. Vinayakumar. Background in embedded systems hardware design, PCB fabrication, and firmware development — bridging device-level engineering with cutting-edge micro-systems research.
+                </p>
+
+                <div class="hero-cta-group">
+                    <a href="#projects" class="btn btn-primary btn-glow">
+                        <i class="fa-solid fa-diagram-project"></i> View Projects
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <i class="fa-solid fa-paper-plane"></i> Contact Me
+                    </a>
+                </div>
+
+                <div class="hero-socials">
+                    <span class="social-label">Connect:</span>
+                    <a href="https://github.com/HuvDy" target="_blank" rel="noopener" title="GitHub Profile" class="social-btn"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/anuvind10/" target="_blank" rel="noopener" title="LinkedIn Profile" class="social-btn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="mailto:anuvindsasi10@gmail.com" title="Email Direct" class="social-btn"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <!-- Hero Profile Card -->
+            <div class="hero-card-wrapper">
+                <div class="glass-card hero-profile-card">
+                    <div class="avatar-container">
+                        <img src="assets/avatar.jpg" alt="Anuvind P - PhD Scholar" class="profile-img">
+                        <div class="avatar-badge" title="PhD Scholar">
+                            <i class="fa-solid fa-atom"></i>
+                        </div>
+                    </div>
+                    <div class="profile-info">
+                        <h3>Anuvind P</h3>
+                        <p class="profile-role">PhD Research Scholar</p>
+                        <p class="profile-dept"><i class="fa-solid fa-microscope"></i> MEMS & Mass Flow Controller</p>
+                        <p class="profile-inst"><i class="fa-solid fa-building-columns"></i> BITS Pilani, K. K. Birla Goa Campus</p>
+                    </div>
+
+                    <div class="quick-skills-tags">
+                        <span class="chip"><i class="fa-solid fa-microchip"></i> Microfabrication</span>
+                        <span class="chip"><i class="fa-solid fa-atom"></i> MEMS</span>
+                        <span class="chip"><i class="fa-solid fa-wind"></i> Mass Flow Controller</span>
+                        <span class="chip"><i class="fa-solid fa-car"></i> CAN/UDS</span>
+                        <span class="chip"><i class="fa-solid fa-laptop-code"></i> Embedded C</span>
+                    </div>
+
+                    <div class="card-footer-metrics">
+                        <div class="metric-item">
+                            <span class="metric-num">PhD Scholar</span>
+                            <span class="metric-lbl">BITS Pilani Goa</span>
+                        </div>
+                        <div class="metric-divider"></div>
+                        <div class="metric-item">
+                            <span class="metric-num">8.04 CGPA</span>
+                            <span class="metric-lbl">M.Tech (NIT Calicut)</span>
+                        </div>
+                        <div class="metric-divider"></div>
+                        <div class="metric-item">
+                            <span class="metric-num">120+</span>
+                            <span class="metric-lbl">Students Mentored</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Metrics Highlight Bar -->
+    <section class="metrics-bar-section">
+        <div class="container metrics-grid">
+            <div class="metric-card glass-card">
+                <div class="metric-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                <div class="metric-content">
+                    <span class="counter" data-target="2025">2025</span>
+                    <p class="metric-title">PhD Scholar @ BITS Goa</p>
+                </div>
+            </div>
+            <div class="metric-card glass-card">
+                <div class="metric-icon"><i class="fa-solid fa-users-viewfinder"></i></div>
+                <div class="metric-content">
+                    <span class="counter" data-target="120">0</span><span class="plus">+</span>
+                    <p class="metric-title">Students Mentored</p>
+                </div>
+            </div>
+            <div class="metric-card glass-card">
+                <div class="metric-icon"><i class="fa-solid fa-diagram-project"></i></div>
+                <div class="metric-content">
+                    <span class="counter" data-target="8">0</span><span class="plus">+</span>
+                    <p class="metric-title">Projects Completed</p>
+                </div>
+            </div>
+            <div class="metric-card glass-card">
+                <div class="metric-icon"><i class="fa-solid fa-award"></i></div>
+                <div class="metric-content">
+                    <span class="counter" data-target="8">0</span><span class="plus">.04</span>
+                    <p class="metric-title">M.Tech CGPA (NIT Calicut)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Academic Overview</span>
+                <h2 class="section-title">About Me</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card main-bio glass-card">
+                    <div class="bio-header">
+                        <i class="fa-solid fa-user-graduate bio-icon"></i>
+                        <div>
+                            <h3>Doctoral Research Scholar</h3>
+                            <p class="text-muted">Supervisor: Dr. Vinayakumar • BITS Pilani, K. K. Birla Goa Campus</p>
+                        </div>
+                    </div>
+                    <p>
+                        I am a PhD Research Scholar at BITS Pilani, K. K. Birla Goa Campus, working under Dr. Vinayakumar in the domain of Microfabrication, MEMS, and Mass Flow Controller. My doctoral research focuses on the design and microfabrication of MEMS-based mass flow controller devices for precision sensing and flow regulation — a field at the intersection of micro-fluidics, advanced sensors, and embedded control hardware.
+                    </p>
+                    <p>
+                        Prior to my PhD, I completed an M.Tech in Electronics Design and Technology from NIT Calicut (CGPA: 8.04) and gained industry experience at Tata Elxsi, Trivandrum, where I worked on Flash Bootloader development and automotive diagnostics (CAN/UDS). My foundation in embedded systems hardware, PCB design, and sensor integration directly informs my approach to building functional, fabrication-ready micro-devices. I have also mentored 120+ students in embedded systems and hardware design through workshops and IEEE leadership roles.
+                    </p>
+                </div>
+
+                <div class="about-card skills-summary glass-card">
+                    <h3 class="card-title"><i class="fa-solid fa-bullseye"></i> Research Focus & Key Metrics</h3>
+                    <div class="stat-boxes-vertical">
+                        <div class="stat-box-item">
+                            <div class="stat-num-badge">PhD</div>
+                            <div>
+                                <h4>BITS Pilani, Goa Campus</h4>
+                                <p class="text-muted">Microfabrication, MEMS & Mass Flow Controller</p>
+                            </div>
+                        </div>
+                        <div class="stat-box-item">
+                            <div class="stat-num-badge">120+</div>
+                            <div>
+                                <h4>Students Mentored</h4>
+                                <p class="text-muted">Embedded systems, IoT & hardware workshops</p>
+                            </div>
+                        </div>
+                        <div class="stat-box-item">
+                            <div class="stat-num-badge">8+</div>
+                            <div>
+                                <h4>Projects Completed</h4>
+                                <p class="text-muted">Embedded systems, medical devices, VLSI & ML</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Professional Track</span>
+                <h2 class="section-title">Work Experience</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="timeline-wrapper">
+                <div class="timeline">
+                    <!-- Experience 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="fa-solid fa-briefcase"></i></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">May 2024 – November 2024</span>
+                            <h3 class="timeline-title">Project Intern</h3>
+                            <p class="timeline-org"><i class="fa-solid fa-building"></i> Tata Elxsi • Trivandrum</p>
+                            <ul class="achievements">
+                                <li><i class="fa-solid fa-angle-right text-accent"></i> Developed a Flash Bootloader with real-time debugging, enhancing ECU startup performance.</li>
+                                <li><i class="fa-solid fa-angle-right text-accent"></i> Implemented CAN Communication and integrated UDS Protocol for automotive diagnostics.</li>
+                                <li><i class="fa-solid fa-angle-right text-accent"></i> Ensured compliance with industry standards for automotive systems.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Experience 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="fa-solid fa-chalkboard-user"></i></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2022 – 2023</span>
+                            <h3 class="timeline-title">Design Intern</h3>
+                            <p class="timeline-org"><i class="fa-solid fa-building"></i> Revertech IT Solutions Pvt Ltd • Kochi</p>
+                            <ul class="achievements">
+                                <li><i class="fa-solid fa-angle-right text-accent"></i> Led multiple workshops, mentoring 120+ students in embedded system development.</li>
+                                <li><i class="fa-solid fa-angle-right text-accent"></i> Spearheaded hardware and software design for IoT-based projects.</li>
+                                <li><i class="fa-solid fa-angle-right text-accent"></i> Managed cross-functional teams and project deliverables.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section id="skills" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Technical Proficiency</span>
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Category 1 -->
+                <div class="skill-category glass-card">
+                    <h3><i class="fa-solid fa-code text-accent"></i> Programming Languages</h3>
+                    <div class="skills-pills">
+                        <span class="skill-pill">Verilog</span>
+                        <span class="skill-pill">Embedded C</span>
+                        <span class="skill-pill">C</span>
+                        <span class="skill-pill">C++</span>
+                        <span class="skill-pill">Python</span>
+                        <span class="skill-pill">MATLAB</span>
+                    </div>
+                </div>
+
+                <!-- Category 2 -->
+                <div class="skill-category glass-card">
+                    <h3><i class="fa-solid fa-screwdriver-wrench text-accent"></i> Development Tools</h3>
+                    <div class="skills-pills">
+                        <span class="skill-pill">Cadence Virtuoso</span>
+                        <span class="skill-pill">Xilinx Vivado</span>
+                        <span class="skill-pill">STM32 Cube IDE</span>
+                        <span class="skill-pill">Keil</span>
+                        <span class="skill-pill">Ansys</span>
+                        <span class="skill-pill">Proteus</span>
+                        <span class="skill-pill">Vector CANoe</span>
+                    </div>
+                </div>
+
+                <!-- Category 3 -->
+                <div class="skill-category glass-card">
+                    <h3><i class="fa-solid fa-microchip text-accent"></i> Hardware Platforms</h3>
+                    <div class="skills-pills">
+                        <span class="skill-pill">ARM Cortex</span>
+                        <span class="skill-pill">STM32</span>
+                        <span class="skill-pill">Arduino</span>
+                        <span class="skill-pill">Raspberry Pi</span>
+                        <span class="skill-pill">S32K3X4EVB-Q172</span>
+                    </div>
+                </div>
+
+                <!-- Category 4 -->
+                <div class="skill-category glass-card">
+                    <h3><i class="fa-solid fa-layer-group text-accent"></i> Core Concepts</h3>
+                    <div class="skills-pills">
+                        <span class="skill-pill">Firmware Development</span>
+                        <span class="skill-pill">RTOS</span>
+                        <span class="skill-pill">Automotive Diagnostics</span>
+                        <span class="skill-pill">SPI/I2C</span>
+                        <span class="skill-pill">UDS Protocol</span>
+                        <span class="skill-pill">VLSI Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Portfolio Showcase</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card glass-card">
+                    <div class="project-header">
+                        <span class="proj-tag">AI & Machine Learning</span>
+                        <h3 class="project-title">Low-Cost Kirby-Bauer Machine</h3>
+                    </div>
+                    <p class="project-desc">
+                        Developed an ML model using YOLO v8 to identify diffusion region boundaries with GUI interface.
+                    </p>
+                    <div class="proj-tech-stack">
+                        <span>YOLO v8</span>
+                        <span>Python</span>
+                        <span>GUI</span>
+                        <span>Medical Automation</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-card">
+                    <div class="project-header">
+                        <span class="proj-tag">Major Project</span>
+                        <h3 class="project-title">GHBOT (Greenhouse Bot)</h3>
+                    </div>
+                    <p class="project-desc">
+                        Developed an autonomous greenhouse robot for crop harvesting, reducing manual labor.
+                    </p>
+                    <div class="proj-tech-stack">
+                        <span>Embedded Systems</span>
+                        <span>Robotics</span>
+                        <span>Automation</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass-card">
+                    <div class="project-header">
+                        <span class="proj-tag">Embedded Systems</span>
+                        <h3 class="project-title">Handheld Force Measuring Device</h3>
+                    </div>
+                    <p class="project-desc">
+                        Developed using STM32 Blue Pill and Force Sensing Resistors (FSRs) for real-time force monitoring in physiotherapy.
+                    </p>
+                    <div class="proj-tech-stack">
+                        <span>STM32</span>
+                        <span>I2C</span>
+                        <span>FSR Sensors</span>
+                        <span>Medical Devices</span>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card glass-card">
+                    <div class="project-header">
+                        <span class="proj-tag">Assistive Technology</span>
+                        <h3 class="project-title">HOLD-ON – Assistive Pen</h3>
+                    </div>
+                    <p class="project-desc">
+                        Designed a pen prototype for individuals with cerebral palsy, improving grip stability and control.
+                    </p>
+                    <div class="proj-tech-stack">
+                        <span>Assistive Technology</span>
+                        <span>Medical Devices</span>
+                        <span>Ergonomic Design</span>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card glass-card">
+                    <div class="project-header">
+                        <span class="proj-tag">Control Systems</span>
+                        <h3 class="project-title">Advanced Motor Control Solution</h3>
+                    </div>
+                    <p class="project-desc">
+                        Implemented motor speed control using MATLAB and Arduino, leveraging PWM for precise adjustments.
+                    </p>
+                    <div class="proj-tech-stack">
+                        <span>MATLAB</span>
+                        <span>Arduino</span>
+                        <span>PWM</span>
+                        <span>Motor Control</span>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card glass-card">
+                    <div class="project-header">
+                        <span class="proj-tag">Digital IC Design</span>
+                        <h3 class="project-title">3-Bit Asynchronous Up-Counter</h3>
+                    </div>
+                    <p class="project-desc">
+                        Designed and simulated using Cadence Virtuoso with static CMOS logic.
+                    </p>
+                    <div class="proj-tech-stack">
+                        <span>Cadence Virtuoso</span>
+                        <span>VLSI</span>
+                        <span>Digital Design</span>
+                        <span>CMOS</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Academic Timeline</span>
+                <h2 class="section-title">Education</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="education-grid">
+                <!-- Education 1 -->
+                <div class="education-card glass-card">
+                    <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <div class="edu-content">
+                        <h3>PhD – Microfabrication, MEMS & Mass Flow Controller</h3>
+                        <h4>BITS Pilani, K. K. Birla Goa Campus</h4>
+                        <span class="duration"><i class="fa-regular fa-calendar"></i> 2025 – Present</span>
+                    </div>
+                </div>
+
+                <!-- Education 2 -->
+                <div class="education-card glass-card">
+                    <div class="edu-icon"><i class="fa-solid fa-university"></i></div>
+                    <div class="edu-content">
+                        <h3>M.Tech – Electronics Design and Technology</h3>
+                        <h4>National Institute of Technology, Calicut</h4>
+                        <span class="duration"><i class="fa-regular fa-calendar"></i> 2023 – 2025</span>
+                        <span class="grade-badge">CGPA: 8.04</span>
+                    </div>
+                </div>
+
+                <!-- Education 3 -->
+                <div class="education-card glass-card">
+                    <div class="edu-icon"><i class="fa-solid fa-school"></i></div>
+                    <div class="edu-content">
+                        <h3>B.Tech – Electronics and Communication Engineering</h3>
+                        <h4>M Dasan Institute of Technology</h4>
+                        <span class="duration"><i class="fa-regular fa-calendar"></i> 2019 – 2023</span>
+                        <span class="grade-badge">CGPA: 7.38</span>
+                    </div>
+                </div>
+
+                <!-- Education 4 -->
+                <div class="education-card glass-card">
+                    <div class="edu-icon"><i class="fa-solid fa-book-open"></i></div>
+                    <div class="edu-content">
+                        <h3>Higher Secondary Education</h3>
+                        <h4>Rahmaniya VHSE</h4>
+                        <span class="duration"><i class="fa-regular fa-calendar"></i> 2017 – 2019</span>
+                        <span class="grade-badge">93%</span>
+                    </div>
+                </div>
+
+                <!-- Education 5 -->
+                <div class="education-card glass-card">
+                    <div class="edu-icon"><i class="fa-solid fa-award"></i></div>
+                    <div class="edu-content">
+                        <h3>Secondary Education</h3>
+                        <h4>Bee Line Public School (CBSE)</h4>
+                        <span class="duration"><i class="fa-regular fa-calendar"></i> 2017</span>
+                        <span class="grade-badge">95%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Get In Touch</span>
+                <h2 class="section-title">Contact Me</h2>
+                <p class="section-desc">
+                    I'm always open to research collaborations, fellowship opportunities, and meaningful projects. Feel free to reach out if you'd like to discuss MEMS, mass flow controller design, embedded systems, or potential research exchanges.
+                </p>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Info Column -->
+                <div class="contact-info-card glass-card">
+                    <h3>Contact Information</h3>
+
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <h4>Email Address</h4>
+                            <a href="mailto:anuvindsasi10@gmail.com" class="contact-link">anuvindsasi10@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+                        <div>
+                            <h4>GitHub</h4>
+                            <a href="https://github.com/HuvDy" target="_blank" rel="noopener" class="contact-link">https://github.com/HuvDy</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fa-brands fa-linkedin"></i></div>
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <a href="https://www.linkedin.com/in/anuvind10/" target="_blank" rel="noopener" class="contact-link">https://www.linkedin.com/in/anuvind10/</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Kozhikode, Kerala, India</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Column -->
+                <div class="contact-form-card glass-card">
+                    <h3>Send Message</h3>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="sender-name">Your Name</label>
+                            <input type="text" id="sender-name" placeholder="Your Name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="sender-email">Your Email</label>
+                            <input type="email" id="sender-email" placeholder="Your Email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" placeholder="Subject" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message-content">Your Message</label>
+                            <textarea id="message-content" rows="4" placeholder="Your Message" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block btn-glow">
+                            <i class="fa-solid fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                    <div id="form-feedback" class="form-feedback"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <h3>Anuvind P</h3>
+                <p>PhD Research Scholar • BITS Pilani, K. K. Birla Goa Campus</p>
+            </div>
+
+            <div class="footer-copy">
+                <p>&copy; <span id="year">2026</span> Anuvind P. All Rights Reserved.</p>
+            </div>
+
+            <a href="#home" class="back-to-top" aria-label="Back to Top" title="Back to top">
+                <i class="fa-solid fa-arrow-up"></i>
+            </a>
+        </div>
+    </footer>
+
+    <!-- JavaScript Application Logic -->
+    <script src="app.js"></script>
+</body>
+</html>
